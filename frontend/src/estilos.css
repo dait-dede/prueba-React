@@ -1,0 +1,5 @@
+body { font-family: system-ui, sans-serif; margin: 2rem auto; max-width: 60rem; padding: 0 1rem; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border-bottom: 1px solid #ccc; padding: 0.4rem; text-align: left; }
+input, select, button { font: inherit; margin: 0 0.5rem 0.5rem 0; padding: 0.35rem; }
+.mensaje { background: #eef; padding: 0.5rem; }
